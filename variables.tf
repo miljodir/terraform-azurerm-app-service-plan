@@ -4,12 +4,6 @@ variable "location" {
   default     = "norwayeast"
 }
 
-variable "location_short" {
-  description = "Short string for Azure location."
-  type        = string
-  default     = "ne1"
-}
-
 variable "resource_group_name" {
   description = "Resource group name"
   type        = string
